@@ -1,0 +1,248 @@
+
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+
+:root{
+    --White: hsl(0, 0%, 100%);
+    --Brown: hsl(14, 45%, 36%);
+    --Stone-100: hsl(30, 54%, 90%);
+    --Stone-150: hsl(30, 18%, 87%);
+    --Stone-600: hsl(30, 10%, 34%);
+    --Stone-900: hsl(24, 5%, 18%);
+    --Rose-800: hsl(332, 51%, 32%);
+    --Rose-50: hsl(330, 100%, 98%);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+}
+
+body{
+    background-color: var(--Stone-100);
+}
+
+.home{
+    display: flex;                
+    justify-content: center;      
+    align-items: center;         
+    height: 100vh;               
+    margin: 20px 0;  
+    margin-top: 200px;
+}
+
+.container{
+    overflow: hidden;
+    background-color: var(--White);
+    width: 45%;
+    padding: 60px 60px;
+    border-radius: 3%;
+    align-items: center;
+    justify-items: center;
+    background-size: cover;
+
+}
+
+.container img{
+    margin-top: 0px;
+    margin-bottom: 50px;
+}
+
+.container h1{
+    display: inline-flex;
+    color: var(--Stone-900);
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.container p{
+    display: inline-block;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 16px;
+    color: var(--Stone-600);
+}
+
+
+/*background-color: var(--second-bg-color);
+
+border-radius: 2rem;
+box-shadow: 0 0 .5rem var(--main-color);
+transition: all .5s ease*/
+
+.container img{
+    width: 100%;
+    border-radius: 3%;
+    background-color: var(--White);
+}
+
+.preparation{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: var(--Rose-50);
+    padding: 20px;
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 5%;
+}
+
+.preparation h1{
+    color: var(--Rose-800);
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 16px;
+}
+
+.preparation ul{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    list-style-position: outside;
+    padding: 20px;
+    font-size: 12px;
+    list-style-position: outside;
+    padding-left: 20px;
+    gap: 10px;
+}
+
+.preparation li{
+    padding-left: 20px;
+    color: var(--Rose-800);
+    justify-content: center;
+}
+
+.preparation p{
+    color: var(--Stone-600);
+}
+
+.preparation span{
+    font-weight: 600;
+}
+
+/* 
+Ingredients style
+==============================================================*/
+.ingredients{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-bottom: 0.8px solid var(--Stone-150);
+}
+
+.ingredients h1{
+    color: var(--Brown);
+    margin-bottom: 20px;
+}
+
+.ingredients ul{
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+    font-size: 12px;
+    color: var(--Brown);
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.ingredients li p{
+    padding-left:20px ;
+    color: var(--Stone-600);
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+}
+
+/* 
+INSTRUCTIOS
+==============================================================*/
+
+
+.Instructions{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    margin-bottom: 20px;
+    border-bottom: 0.8px  solid var(--Stone-150);
+}
+
+.Instructions h1{
+    color: var(--Brown);
+    margin-bottom: 20px;
+}
+
+.listaul{
+    list-style-type: decimal;
+    font-family: "Outfit", sans-serif;
+    font-weight: 600;
+    color: var(--Brown);
+    padding-left: 20px;
+    list-style-position: outside;
+    margin-bottom: 25px;
+}
+.Instructions li{
+    padding-left: 20px;  
+    font-family: "Outfit", sans-serif;
+    font-weight: 600;
+}
+
+.Instructions span{
+    font-family: "Outfit", sans-serif;
+    font-weight: 600;
+}
+
+.lista{
+    display: flex;
+    flex-direction: column;
+}
+
+/* 
+SECCION NUTRICION
+==============================================================*/
+
+.nutrition{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    margin-bottom: 0.8px solid var(--Stone-150);
+}
+
+.nutrition h1{
+    color: var(--Brown);
+    margin-bottom: 20px;
+}
+
+.nutrition p{
+    margin-bottom: 20px;
+}
+
+.nutrition ul{
+    justify-content: space-between;
+}
+
+.nutrition li{
+    margin-top: 20px;
+    justify-content: space-between;
+    border-bottom: 0.8px solid var(--Stone-150);
+}
+
+.nutrition p{
+    display:inline-block;
+}
+
+
+
+
