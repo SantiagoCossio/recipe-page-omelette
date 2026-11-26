@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Recipe Page – Classic Omelette
 
 A clean and responsive recipe page featuring a classic omelette recipe, developed as part of a Frontend Mentor challenge.
@@ -37,3 +38,7 @@ Through this project, I practiced structuring semantic HTML, organizing CSS styl
 Author
 
 Developed by santiago gomez cossio.
+=======
+# recipe-page-omelette
+A responsive recipe page for a classic omelette, built with HTML5 and CSS3 as part of a Frontend Mentor challenge.
+>>>>>>> 69163b05bc3f3d67cc00797c13203310741fc87a
